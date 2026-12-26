@@ -25,8 +25,9 @@ Default unresolved in-scope choices inside a PR and record each in the PR body's
 
 ## Verification
 
-Run `skill-validate` on every skill directory you add or modify before pushing:
+Run the repository validator and `skill-validate` on every skill directory before pushing:
 
 ```bash
+python3 scripts/validate.py
 for d in skills/*/; do skill-validate "$d"; done
 ```
